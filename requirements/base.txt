@@ -1,0 +1,5 @@
+# Shared dependencies (installed by cpu.txt and gpu.txt; do not install alone).
+# Version ranges for installation, not a lock of the manuscript environment.
+numpy>=1.26,<2.0
+pandas>=2.0
+matplotlib>=3.7

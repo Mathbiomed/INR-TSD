@@ -1,0 +1,4 @@
+# NVIDIA GPU — Linux x86-64, Python 3.11
+# Installs the CUDA/cuDNN runtime wheels; only a compatible NVIDIA driver is needed on the host.
+-r base.txt
+tensorflow[and-cuda]>=2.16,<2.20
